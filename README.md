@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Ashutosh Singh  
 
-### 💼 Lead Consultant | 7.9+ Years Experience  
+### 💼 Lead Consultant | 8+ Years Experience  
 
 ---
 
 ## 🚀 About Me  
-Experienced **Lead Consultant** with **7.9+ years** of expertise in the **Information Technology and Services** sector.  
+Experienced **Lead Consultant** with **8+ years** of expertise in the **Information Technology and Services** sector.  
 
 With a strong foundation in **API testing**,**automation testing** and **mobile application testing**, I specialize in building scalable frameworks and ensuring product excellence across complex environments.  
 
